@@ -58,4 +58,6 @@ curl.exe -X POST http://127.0.0.1:8000/api/eggs `
 python -m unittest -v test_api
 ```
 
-**Author:** [Branham Simiyu](https://github.com/branhamsimiyu8289)
+##Author: 
+
+[Branham Simiyu](https://github.com/branhamsimiyu8289)
